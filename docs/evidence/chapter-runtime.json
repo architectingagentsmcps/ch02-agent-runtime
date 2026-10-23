@@ -1,0 +1,180 @@
+{
+  "status": "passed",
+  "chapter": 2,
+  "checks": [
+    "actual agent runtime event ledger",
+    "no tool dispatch after budget denial"
+  ],
+  "artifacts": {
+    "ledger": {
+      "candidate": "observation-driven",
+      "mode": "deterministic",
+      "status": "completed",
+      "reason_code": "SUPPORTED_PILOT_FACT",
+      "steps": 5,
+      "reads": 3,
+      "trace": [
+        {
+          "step": 1,
+          "operation": "search",
+          "target": "vlan",
+          "status": "completed",
+          "observation": "vlan-entry"
+        },
+        {
+          "step": 2,
+          "operation": "read",
+          "target": "vlan-entry",
+          "status": "completed",
+          "observation": "source found"
+        },
+        {
+          "step": 3,
+          "operation": "read",
+          "target": "revised-vlan-index",
+          "status": "completed",
+          "observation": "source found"
+        },
+        {
+          "step": 4,
+          "operation": "read",
+          "target": "revised-vlan-lesson",
+          "status": "completed",
+          "observation": "source found"
+        },
+        {
+          "step": 5,
+          "operation": "finish",
+          "target": "revised-vlan-lesson",
+          "status": "completed",
+          "observation": null
+        }
+      ],
+      "answer": "A VLAN is a logical Layer 2 broadcast domain.",
+      "citation": {
+        "document_id": "revised-vlan-lesson",
+        "source_sha256": "4a0a4b8551f8488ba657d888f1201cdabf33b247f412889811bc6f2a72a608ab",
+        "start": 193,
+        "end": 238
+      },
+      "goal_met": true,
+      "events": [
+        {
+          "step": 1,
+          "phase": "proposed",
+          "operation": "search",
+          "target": "vlan"
+        },
+        {
+          "step": 1,
+          "phase": "admitted",
+          "operation": "search",
+          "target": "vlan"
+        },
+        {
+          "step": 1,
+          "phase": "dispatched",
+          "operation": "search",
+          "target": "vlan"
+        },
+        {
+          "step": 1,
+          "phase": "observed",
+          "operation": "search",
+          "target": "vlan"
+        },
+        {
+          "step": 2,
+          "phase": "proposed",
+          "operation": "read",
+          "target": "vlan-entry"
+        },
+        {
+          "step": 2,
+          "phase": "admitted",
+          "operation": "read",
+          "target": "vlan-entry"
+        },
+        {
+          "step": 2,
+          "phase": "dispatched",
+          "operation": "read",
+          "target": "vlan-entry"
+        },
+        {
+          "step": 2,
+          "phase": "observed",
+          "operation": "read",
+          "target": "vlan-entry"
+        },
+        {
+          "step": 3,
+          "phase": "proposed",
+          "operation": "read",
+          "target": "revised-vlan-index"
+        },
+        {
+          "step": 3,
+          "phase": "admitted",
+          "operation": "read",
+          "target": "revised-vlan-index"
+        },
+        {
+          "step": 3,
+          "phase": "dispatched",
+          "operation": "read",
+          "target": "revised-vlan-index"
+        },
+        {
+          "step": 3,
+          "phase": "observed",
+          "operation": "read",
+          "target": "revised-vlan-index"
+        },
+        {
+          "step": 4,
+          "phase": "proposed",
+          "operation": "read",
+          "target": "revised-vlan-lesson"
+        },
+        {
+          "step": 4,
+          "phase": "admitted",
+          "operation": "read",
+          "target": "revised-vlan-lesson"
+        },
+        {
+          "step": 4,
+          "phase": "dispatched",
+          "operation": "read",
+          "target": "revised-vlan-lesson"
+        },
+        {
+          "step": 4,
+          "phase": "observed",
+          "operation": "read",
+          "target": "revised-vlan-lesson"
+        },
+        {
+          "step": 5,
+          "phase": "proposed",
+          "operation": "finish",
+          "target": "revised-vlan-lesson"
+        },
+        {
+          "step": 5,
+          "phase": "admitted",
+          "operation": "finish",
+          "target": "revised-vlan-lesson"
+        },
+        {
+          "step": 5,
+          "phase": "validated",
+          "operation": "finish",
+          "target": "revised-vlan-lesson"
+        }
+      ]
+    }
+  },
+  "scope": "Real deterministic author-machine Compose rehearsal, not production qualification"
+}
