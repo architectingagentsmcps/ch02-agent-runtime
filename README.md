@@ -10,6 +10,25 @@ qualification is implied.
 
 ## Start with Docker Compose
 
+## First inspect the bounded ReAct cycle offline
+
+From this repository root, no Docker or provider account is required:
+
+```bash
+python3 -m pilot.react_lab
+python3 -m unittest discover -s tests -p test_react_lab.py -v
+python3 -m pilot.react_lab --max-steps 1
+```
+
+The last command deliberately exits 2. Compare proposal steps, dispatched tool
+calls, observations, and the final supported citation. `finish` is not a tool
+call. Try `--scenario forbidden-operation` separately: denial must dispatch zero
+tools. This demonstrates the controller side of a ReAct-style action/observation
+cycle with a deterministic policy, not a live model's reasoning or a production
+authorization system. The existing runtime API returns the same actual events.
+
+## Start the services
+
 ```bash
 cp .env.example .env
 # Set POSTGRES_PASSWORD to a fresh local value. Do not commit .env.
